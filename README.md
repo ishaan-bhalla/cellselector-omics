@@ -10,9 +10,9 @@
 ![React](https://img.shields.io/badge/React_+_TypeScript-frontend-3178C6?style=for-the-badge&logo=react&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-deployment-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-<a href="https://cellselectoromics.com"><img src="docs/figures/home.png" alt="CellSelector Omics landing page" width="90%"></a>
+<img src="docs/figures/top_picks.png" alt="Top three cell lines picked for EGFR, KRAS, BRCA1 and TP53" width="95%">
 
-<sub>MSc Data Science group project, University of Bristol, with AstraZeneca (June to September 2026).</sub>
+<sub>The live site's top three picks for four genes (not hand-picked). Each gene class is ranked on different evidence: expression for EGFR, damaging mutations for BRCA1, and wild-type controls for TP53.<br>MSc Data Science group project, University of Bristol, with AstraZeneca (June to September 2026).</sub>
 
 </div>
 
@@ -39,6 +39,8 @@
 ## 1. What it does
 
 Before a scientist can test a drug target, they need cell lines that suit the gene they are studying. Which lines suit it depends on the gene: for a receptor like EGFR you want lines that express it strongly, while for a tumour suppressor what matters is whether the gene is intact or mutated.
+
+<a href="https://cellselectoromics.com"><img src="docs/figures/home.png" alt="CellSelector Omics landing page" width="90%"></a>
 
 CellSelector Omics takes a gene (or several), optional disease and exclusion filters, and returns ranked cell lines with:
 
