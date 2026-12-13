@@ -61,11 +61,9 @@ Asking for the AI justification explains the pick, flags trade-offs (for example
 
 ## 3. Architecture
 
-<div align="center">
-<a href="https://gitdiagram.com/ishaan-bhalla/cellselector-omics"><img src="docs/figures/architecture_gitdiagram.png" alt="Architecture diagram of ishaan-bhalla/cellselector-omics" width="80%"></a>
+[![Architecture diagram of ishaan-bhalla/cellselector-omics](https://gitdiagram.com/ishaan-bhalla/cellselector-omics/diagram.png)](https://gitdiagram.com/ishaan-bhalla/cellselector-omics?utm_source=readme&utm_medium=picture)
 
-<sub>Code map generated with <a href="https://gitdiagram.com/ishaan-bhalla/cellselector-omics">GitDiagram</a> (click for the interactive version).</sub>
-</div>
+*Architecture diagram (GitDiagram; click to explore it interactively).*
 
 How a request flows, and where each gene class is handled:
 
