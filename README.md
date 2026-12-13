@@ -61,6 +61,14 @@ Asking for the AI justification explains the pick, flags trade-offs (for example
 
 ## 3. Architecture
 
+<div align="center">
+<a href="https://gitdiagram.com/ishaan-bhalla/cellselector-omics"><img src="docs/figures/architecture_gitdiagram.png" alt="Architecture diagram of ishaan-bhalla/cellselector-omics" width="80%"></a>
+
+<sub>Code map generated with <a href="https://gitdiagram.com/ishaan-bhalla/cellselector-omics">GitDiagram</a> (click for the interactive version).</sub>
+</div>
+
+How a request flows, and where each gene class is handled:
+
 ```mermaid
 flowchart TD
     U([Scientist]) --> FE["React + TypeScript app<br/>search, filters, graph explorer"]
