@@ -61,37 +61,9 @@ Asking for the AI justification explains the pick, flags trade-offs (for example
 
 ## 3. Architecture
 
-[![Architecture diagram of ishaan-bhalla/cellselector-omics](https://gitdiagram.com/ishaan-bhalla/cellselector-omics/diagram.png)](https://gitdiagram.com/ishaan-bhalla/cellselector-omics?utm_source=readme&utm_medium=picture)
+<a href="https://gitdiagram.com/ishaan-bhalla/cellselector-omics?utm_source=readme&utm_medium=picture"><img src="docs/figures/architecture.png" alt="Architecture diagram of ishaan-bhalla/cellselector-omics" width="85%"></a>
 
 *Architecture diagram (GitDiagram; click to explore it interactively).*
-
-How a request flows, and where each gene class is handled:
-
-```mermaid
-flowchart TD
-    U([Scientist]) --> FE["React + TypeScript app<br/>search, filters, graph explorer"]
-    FE -->|gene, filters| API["FastAPI<br/>api/main.py"]
-
-    Data[("Public data<br/>HPA · DepMap / CCLE · CCLE proteomics<br/>NCBI GEO · Cellosaurus")]
-    Data --> P["Integration pipeline<br/>pipeline/, merge/"]
-    P --> T[(Integrated cell-line table<br/>2,076 lines)]
-    P --> G[(Neo4j graph<br/>cell lines, genes, pathways)]
-
-    API --> C["Classical ranker<br/>models/classical/"]
-    C --> K{Gene class}
-    K -->|tissue-specific| S1[expression-weighted]
-    K -->|ubiquitous| S2[class weights + TP53 wild-type penalty]
-    K -->|loss-of-function| S3[mutation-impact weighted]
-    T --> C
-    G -->|Random Walk with Restart| C
-    C -->|ranked lines + evidence| API
-
-    API --> A["LLM justification<br/>models/agentic/"]
-    A --> L["Groq gpt-oss-20b"]
-    A --> N["NCBI PubMed<br/>real citations"]
-    A -->|explanation + sources| API
-    API --> FE
-```
 
 | Layer | What it uses |
 |---|---|
