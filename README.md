@@ -61,7 +61,7 @@ Asking for the AI justification explains the pick, flags trade-offs (for example
 
 ## 3. Architecture
 
-<a href="https://gitdiagram.com/ishaan-bhalla/cellselector-omics?utm_source=readme&utm_medium=picture"><img src="docs/figures/architecture.png" alt="Architecture diagram of ishaan-bhalla/cellselector-omics" width="85%"></a>
+[![Architecture diagram of ishaan-bhalla/cellselector-omics](https://gitdiagram.com/ishaan-bhalla/cellselector-omics/diagram.png)](https://gitdiagram.com/ishaan-bhalla/cellselector-omics?utm_source=readme&utm_medium=picture)
 
 *Architecture diagram (GitDiagram; click to explore it interactively).*
 
